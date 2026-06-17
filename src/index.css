@@ -1,0 +1,79 @@
+:root { 
+    color-scheme: light; 
+    --primary-color: #6b3b5a; 
+    --accent: #9b5e96; 
+    --accent-hover: #8a4b8b; 
+    --text: #1f1b2e; 
+    --text-body: #2f2d3c; 
+    --text-secondary: #6d6b7c; 
+    --bg: #f8f5fb; 
+    --panel: #ffffff; 
+    --panel-secondary: rgba(255, 255, 255, 0.92); 
+    --border: #e8e2f3; 
+    --shadow: rgba(99, 102, 241, 0.12); 
+} 
+
+body.dark { 
+    color-scheme: dark; 
+        --bg: #0f0a15; 
+        --panel: #1e1733; 
+        --panel-secondary: rgba(30, 23, 51, 0.92); 
+        --border: #322652; 
+        --text: #f5f0ff; 
+        --text-body: #d9d3f0; 
+        --text-secondary: #b7aee0; 
+        --accent: #b16ee6; 
+        --accent-hover: #cb8ff3; 
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body { 
+    margin: 0; font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; 
+    min-height: 100vh; 
+    background: radial-gradient(circle at top, rgba(155, 94, 150, 0.12), transparent 25%), var(--bg); 
+    color: var(--text-body); 
+    line-height: 1.7; 
+    transition: background 0.3s ease, color 0.3s ease; }
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.animate-fade-up {
+  opacity: 0;
+  transform: translateY(10px);
+  animation: fadeUp 700ms ease forwards;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card-grid article:hover,
+.position-card:hover,
+.stat-card:hover {
+  transform: translateY(-6px);
+  transition: transform 220ms ease;
+}
